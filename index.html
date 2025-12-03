@@ -1,432 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NextGen Coders</title>
 
-<link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
 
-
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
-/>
-
-
-
-
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-    <link rel = "stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <nav>
+    <!-- Navigation -->
+    <nav class="w-full h-20 fixed top-0 z-50 bg-bg/95 backdrop-blur-sm">
+        <div class="container h-full flex justify-between items-center px-4">
+            <a href="index.html" class="font-bold text-xl tracking-wide hover:text-primary transition-colors">
+                <h4>NEXTGEN CODERS</h4>
+            </a>
 
-       <div class="container nav__container">
-        <a href="index.html"><h4>NEXTGEN CODERS</h4></a>
-        <ul class="nav__menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="courses.html">Courses</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <ul class="nav__menu flex items-center gap-12 md:gap-8 text-sm font-medium">
+                <li><a href="index.html" class="hover:text-primary transition-all duration-300">Home</a></li>
+                <li><a href="pages/about.html" class="hover:text-primary transition-all duration-300">About</a></li>
+                <li><a href="pages/courses.html" class="hover:text-primary transition-all duration-300">Courses</a></li>
+                <li><a href="pages/contact.html" class="hover:text-primary transition-all duration-300">Contact</a></li>
+            </ul>
 
-        </ul>
-
-        <button id="open-menu-btn"><i class="uil uil-bars"></i></button>
-        <button id="close-menu-btn"><i class="uil uil-multiply"></i></button>
-       </div>
+            <button id="open-menu-btn" class="hidden md:inline-block bg-transparent text-3xl text-white cursor-pointer">
+                <i class="uil uil-bars"></i>
+            </button>
+            <button id="close-menu-btn" class="hidden bg-transparent text-3xl text-white cursor-pointer">
+                <i class="uil uil-multiply"></i>
+            </button>
+        </div>
     </nav>
 
+    <!-- Header Section -->
+    <header class="pt-32 pb-20 min-h-screen flex items-center">
+        <div class="container px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-12 lg:gap-20">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                        Empowering the Next Generation of Coders
+                    </h1>
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed">
+                        At NextGen Coders, we make learning to code fun, easy, and exciting!
+                        Through interactive lessons and creative projects, kids learn to build games, apps, and animations —
+                        developing real-world skills while exploring their imagination.
+                    </p>
+                    <a href="pages/courses.html" class="btn btn-primary inline-block mt-4">Get Started</a>
+                </div>
 
-    <header>
-
-        <div class="container header__container">
-        <div class="header__left">
-            <h1>Empowering the Next Generation of Coders</h1>
-            <p>At NextGen Coders, we make learning to code fun, easy, and exciting! 
-                Through interactive lessons and creative projects, kids learn to build games, apps, and animations — 
-                developing real-world skills while exploring their imagination.</p>
-
-              <a href="courses.html"class="btn btn-primary">Get Started</a>
-
-        </div>
-
-        <div class="header__right">
-            <div class="header__right-image">
-                <img src="./images/8.png">
+                <div class="flex justify-center items-center">
+                    <img src="./images/8.png" alt="NextGen Coders" class="w-full max-w-lg">
+                </div>
             </div>
         </div>
-        </div>
-
     </header>
 
+    <!-- Categories Section -->
+    <section class="bg-bg1 py-20">
+        <div class="container px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-12 lg:gap-16">
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-bold leading-tight">Categories</h2>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        We believe every child has the power to create something amazing with technology.
+                        Our learning categories are carefully designed to spark curiosity and build confidence
+                        as kids explore the world of coding. Our goal is simple: to nurture the next generation
+                        of thinkers, creators, and innovators who will shape the future — while making every
+                        step of the journey fun, inspiring, and unforgettable.
+                    </p>
+                    <a href="#" class="btn inline-block">Learn More</a>
+                </div>
 
-    <section class="categories">
-<div class="container categories__container">
-    <div class="categories__left">
-        <h1>Categories</h1>
-        <p>
-            We  believe every child has the power
-             to create something amazing with technology. 
-             Our learning categories are carefully designed to spark curiosity 
-             and build confidence as kids explore the world of coding. 
-             Our goal is simple: to nurture the next generation of thinkers, 
-             creators, and innovators who will shape the future — while making
-              every step of the journey fun, inspiring, and unforgettable.
-            
-        </p>
-        <a href="#" class="btn">Learn More</a>
-        </div>
-
-       <div class="categories__right">
-        <article class="category">
-        <span class="category__icon">
-            <i class="uil uil-bitcoin-circle"></i>
-        </span>
-
-        <h5>Scratch Programming</h5>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
-            Beatae blanditiis deserunt nemo  </p>
-        </article>
-
-        <article class="category">
-            <span class="category__icon">
-                <i class="uil uil-palette"></i>
-            </span>
-            <h5>Robotics</h5>
-
-            
-            <p>Scratch makes coding fun and creative! Kids learn to build games, stories, and animations using 
-                .</p>
-            </article>
-
-            <article class="category">
-                <span class="category__icon"><i class="uil uil-palette"></i></span>
-                <h5>3D Modelling</h5>
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Possimus, reiciendis sit. Fuga,
-                     tempore veniam? </p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-5">
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-primary p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-bitcoin-circle"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">Scratch Programming</h5>
+                    <p class="text-[0.85rem]">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Beatae blanditiis deserunt nemo
+                    </p>
                 </article>
 
-                <article class="category">
-                    <span class="category__icon"><i class="uil uil-palette"></i></span>
-                    <h5>Introduction to Html and CSS</h5>
-                    <p>Scratch makes coding fun and creative! Kids learn to
-                        </p>
-                    </article>
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-danger p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-palette"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">Robotics</h5>
+                    <p class="text-[0.85rem]">
+                        Scratch makes coding fun and creative! Kids learn to build games, stories, and animations using.
+                    </p>
+                </article>
 
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-success p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-palette"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">3D Modelling</h5>
+                    <p class="text-[0.85rem]">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Possimus, reiciendis sit. Fuga,
+                        tempore veniam?
+                    </p>
+                </article>
 
-                    <article class="category">
-                        <span class="category__icon"><i class="uil uil-palette"></i></span>
-                        <h5>AI For Kids</h5>
-                        <p>Scractch makes coding fun and creative! Kids 
-                        </article>
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-warning p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-palette"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">Introduction to Html and CSS</h5>
+                    <p class="text-[0.85rem]">
+                        Scratch makes coding fun and creative! Kids learn to
+                    </p>
+                </article>
 
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-primary p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-palette"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">AI For Kids</h5>
+                    <p class="text-[0.85rem]">
+                        Scractch makes coding fun and creative! Kids
+                    </p>
+                </article>
 
-                        <article class="category">
-                            <span class="category__icon"><i class="uil uil-palette"></i></span>
-                            <h5>App Creation For Kids</h5>
-                            <p>Scratch makes coding fun and creative! Kids learn to build
-                                .</p>
-                            </article>                   
-   </div>
-
-    </section>
-
-    <section class="courses">
-        <h2>Exciting Courses for Young Creators</h2>
-        <div class="container courses__container">
-            <article class="course">
-                <div class="course__image">
-                    <img src="./images/game.png">
-                    </div>
-                    <div class="courses__info">
-                    <h4>Game Creation Lab</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit delectus, suscipit voluptatibus obcaecati non tempore?</p>
-                    <a href="courses.html" class="btn btn-primary">Learn More</a>
-                    
-            </article>
-
-             <article class="course">
-                <div class="course__image">
-                    <img src="./images/robotics.png">
-               
-                    </div>
-                    <div class="courses__info">
-                        <h4>Smart Machines Workshop</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit delectus, suscipit voluptatibus obcaecati non tempore?.</p>
-                         <a href="courses.html" class="btn btn-primary">Learn More</a>
-
-
-                    </div>
-                                   
-            </article>
-
-          
-              <article class="course">
-                <div class="course__image">
-                    <image src="./images/3d.png">
-               
-                    </div>
-                    <div class="courses__info">
-                    <h4>3D World Creators</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit delectus, suscipit voluptatibus obcaecati non tempore?</p>
-                    <a href="courses.html" class="btn btn-primary">Learn More</a>
-                    
-            </article>
-  
+                <article
+                    class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
+                    <span class="category__icon bg-success p-3 rounded-[0.9rem] inline-block">
+                        <i class="uil uil-palette"></i>
+                    </span>
+                    <h5 class="text-lg my-8 mb-4">App Creation For Kids</h5>
+                    <p class="text-[0.85rem]">
+                        Scratch makes coding fun and creative! Kids learn to build.
+                    </p>
+                </article>
+            </div>
+        </div>
         </div>
     </section>
 
+    <!-- Courses Section -->
+    <section class="py-20">
+        <div class="container px-4">
+            <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Exciting Courses for Young Creators</h2>
 
-<section class="faqs">
-    <h2>Frequently Asked Questions</h2>
-    <div class="container faqs__container">
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>How do I know the right course for my child?</h4>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea quae doloremque maiores consequatur
-         repudiandae exercitationem quia minus architecto odit mollitia, labore perspiciatis, rerum, dolores voluptatibus
-          veniam excepturi facere tenetur impedit!</p>
-      
-   </div>
-      
-        </article>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <article class="course-card">
+                <div class="overflow-hidden">
+                    <img src="./images/game.png" alt="Game Creation Lab" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-semibold mb-3">Game Creation Lab</h4>
+                    <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                        Dive into the world of game development with our interactive game creation workshop! Kids will learn to design and build their own video games while developing problem-solving and creative thinking skills.
+                    </p>
+                    <a href="pages/courses.html" class="btn btn-primary inline-block px-6 py-2 rounded-full text-sm font-medium hover:bg-opacity-90 transition-colors">Learn More</a>
+                </div>
+            </article>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>What age group is this program for?</h4>
-      <p>A: Our courses are designed for kids aged 7–14, with activities tailored to each age level and skill set.</p>
-      
-   </div>
-      
-        </article>
+            <article class="course-card">
+                <div class="overflow-hidden">
+                    <img src="./images/robotics.png" alt="Smart Machines Workshop" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-semibold mb-3">Smart Machines Workshop</h4>
+                    <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                        Explore the exciting world of robotics and automation! Kids will build and program their own robots, learning engineering concepts and computational thinking in a hands-on, engaging environment.
+                    </p>
+                    <a href="pages/courses.html" class="btn btn-primary inline-block px-6 py-2 rounded-full text-sm font-medium hover:bg-opacity-90 transition-colors">Learn More</a>
+                </div>
+            </article>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>Do my kids need any prior experience to join?</h4>
-      <p>A: Not at all! We start from the basics, so even complete beginners can jump in and start coding right away.</p>
-      
-   </div>
-      
-        </article>
+            <article class="course-card">
+                <div class="overflow-hidden">
+                    <img src="./images/3d.png" alt="3D World Creators" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-semibold mb-3">3D World Creators</h4>
+                    <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                        Unleash creativity in three dimensions! Students will learn 3D modeling and design principles to bring their imagination to life, creating everything from simple objects to complex virtual worlds.
+                    </p>
+                    <a href="pages/courses.html" class="btn btn-primary inline-block px-6 py-2 rounded-full text-sm font-medium hover:bg-opacity-90 transition-colors">Learn More</a>
+                </div>
+            </article>
+        </div>
+        </div>
+    </section>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-          <h4>Do my kids need any prior experience to join?</h4>
-      <p>A: Not at all! We start from the basics, so even complete beginners can jump in and start coding right away.</p>
-   </div>
-      
-        </article>
+  <!-- FAQs Section -->
+<section class="bg-bg1 py-20 faq-section">
+    <div class="container px-4">
+        <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Frequently Asked Questions</h2>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>What equipment or software do we need?</h4>
-      <p>A: Just a computer or tablet with internet access! We’ll guide you through any free tools needed for the lessons.</p>
-      
-   </div>
-      
-        </article>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-6xl mx-auto">
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">How do I know the right course for my child?</h4>
+                    <p class="text-sm md:text-base">
+                        We offer a free consultation to help match your child with the perfect course based on their age, interests, and skill level. Our team will guide you through our course options and recommend the best starting point for your child's coding journey.
+                    </p>
+                </div>
+            </article>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>How are the classes conducted?</h4>
-      <p>A: Our lessons are a mix of interactive tutorials, hands-on projects, and fun challenges. We also offer both online and in-person sessions depending on your location.</p>
-      
-   </div>
-      
-        </article>
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">What age group is this program for?</h4>
+                    <p class="text-sm md:text-base">
+                        Our courses are designed for kids aged 7–14, with activities tailored to each age level and skill set. We have beginner, intermediate, and advanced tracks to ensure every child learns at the right pace.
+                    </p>
+                </div>
+            </article>
 
-        <article class="faq">
-            
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>What will my child be able to do after the course?</h4>
-      <p>A: By the end, they’ll have created games, animations, websites, and more — while learning problem-solving and creativity skills they can use for life.</p>
-      
-   </div>
-      
-        </article>
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">Do my kids need any prior experience to join?</h4>
+                    <p class="text-sm md:text-base">
+                        Not at all! We start from the basics, so even complete beginners can jump in and start coding right away. Our curriculum is designed to build skills progressively, from foundational concepts to advanced projects.
+                    </p>
+                </div>
+            </article>
 
-        <article class="faq">
-      <div class="faq__icon"><i class="uil uil-plus"></i></div>
-      <div class="question__answer">
-      <h4>How long are the courses?</h4>
-      <p>A: Most of our beginner programs run for 6–8 weeks, with flexible scheduling for different learning paces.</p>
-      
-   </div>
-      
-        </article>
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">What equipment or software do we need?</h4>
+                    <p class="text-sm md:text-base">
+                        Just a computer or tablet with internet access! We'll guide you through any free tools needed for the lessons. All software platforms we use are beginner-friendly and available at no additional cost.
+                    </p>
+                </div>
+            </article>
 
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">How are the classes conducted?</h4>
+                    <p class="text-sm md:text-base">
+                        Our lessons are a mix of interactive tutorials, hands-on projects, and fun challenges. We offer both online and in-person sessions depending on your location. Each class includes live instruction, guided practice, and creative project work.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">What will my child be able to do after the course?</h4>
+                    <p class="text-sm md:text-base">
+                        By the end, they'll have created games, animations, websites, and more — while learning problem-solving and creativity skills they can use for life. Students will have a portfolio of projects to showcase their skills.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">How long are the courses?</h4>
+                    <p class="text-sm md:text-base">
+                        Most of our beginner programs run for 6–8 weeks, with flexible scheduling for different learning paces. We also offer intensive workshops and long-term programs for students who want to dive deeper into specific topics.
+                    </p>
+                </div>
+            </article>
+
+            <article class="faq p-6 md:p-8 flex items-start gap-4 md:gap-6 cursor-pointer">
+                <div class="faq__icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="question__answer flex-1">
+                    <h4 class="text-base md:text-lg leading-relaxed font-medium mb-2">Can my child continue learning after the initial course?</h4>
+                    <p class="text-sm md:text-base">
+                        Absolutely! We offer progressive learning paths where students can advance from beginner to intermediate and advanced levels. Many of our students continue with us for years, constantly building new skills and taking on more complex projects.
+                    </p>
+                </div>
+            </article>
+        </div>
     </div>
 </section>
 
+    <!-- Testimonials Section -->
+    <section class="py-20 overflow-hidden">
+        <div class="container px-4 mySwiper">
+            <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Schools and Parents Testimonials</h2>
 
-<section class="container testimonials__container mySwiper">
-    <h2>Schools and Parents Testimonials</h2>
+        <div class="swiper-wrapper pb-12">
+            <article class="testimonial swiper-slide pt-8">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
+                    <img src="./images/lovy.jpg" alt="Testimonial">
+                </div>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Bright Angels Academy</h5>
+                    <small class="text-gray-400">Principal</small>
+                </div>
+                <div class="testimonial__body">
+                    <p>"NextGen Coders has transformed how our students engage with technology. The curriculum is well-structured, and our kids are now creating their own games and apps with confidence!"</p>
+                </div>
+            </article>
 
-    <div class="swiper-wrapper">
+            <article class="testimonial swiper-slide pt-8">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
+                    <img src="./images/lovy.jpg" alt="Testimonial">
+                </div>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Springfield Academy</h5>
+                    <small class="text-gray-400">Principal</small>
+                </div>
+                <div class="testimonial__body">
+                    <p>"We've seen remarkable growth in our students' problem-solving abilities. The instructors are passionate and make learning fun. Highly recommend NextGen Coders!"</p>
+                </div>
+            </article>
 
-        <article class="testimonial swiper-slide">
-            <div class="avatar">
-                <img src="./images/lovy.jpg">
-            </div>
-            <div class="testimonial__info">
-                <h5>Bright Angels Academy</h5>
-                <small>Principal</small>
-            </div>
-            <div class="testimonial__body">
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
-            </div>
-        </article>
+            <article class="testimonial swiper-slide pt-8">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
+                    <img src="./images/lovy.jpg" alt="Testimonial">
+                </div>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Sarah Johnson</h5>
+                    <small class="text-gray-400">Parent</small>
+                </div>
+                <div class="testimonial__body">
+                    <p>"My daughter was hesitant about coding at first, but now she can't wait for her next class! She's built her own game and is so proud. Thank you NextGen Coders!"</p>
+                </div>
+            </article>
 
-        <article class="testimonial swiper-slide">
-            <div class="avatar">
-                <img src="./images/lovy.jpg">
-            </div>
-            <div class="testimonial__info">
-                <h5>Springfield Academy</h5>
-                <small>Principal</small>
-            </div>
-            <div class="testimonial__body">
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
-            </div>
-        </article>
+            <article class="testimonial swiper-slide pt-8">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
+                    <img src="./images/lovy.jpg" alt="Testimonial">
+                </div>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Greenfield School</h5>
+                    <small class="text-gray-400">IT Coordinator</small>
+                </div>
+                <div class="testimonial__body">
+                    <p>"The robotics workshop was a huge hit! Students learned teamwork, engineering, and coding all at once. It's been an invaluable addition to our curriculum."</p>
+                </div>
+            </article>
 
-        <article class="testimonial swiper-slide">
-            <div class="avatar">
-                <img src="./images/lovy.jpg">
-            </div>
-            <div class="testimonial__info">
-                <h5>Bright Angels Academy</h5>
-                <small>Principal</small>
-            </div>
-            <div class="testimonial__body">
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
-            </div>
-        </article>
-
-        <article class="testimonial swiper-slide">
-            <div class="avatar">
-                <img src="./images/lovy.jpg">
-            </div>
-            <div class="testimonial__info">
-                <h5>Bright Angels Academy</h5>
-                <small>Principal</small>
-            </div>
-            <div class="testimonial__body">
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
-            </div>
-        </article>
-
-        <article class="testimonial swiper-slide">
-            <div class="avatar">
-                <img src="./images/lovy.jpg">
-            </div>
-            <div class="testimonial__info">
-                <h5>Bright Angels Academy</h5>
-                <small>Principal</small>
-            </div>
-            <div class="testimonial__body">
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
-            </div>
-        </article>
-
-    </div>
-
-    
-    <div class="swiper-pagination"></div>
-</section>
-
-
-<footer>
-    <div class="container footer__container">
-
-        <div class="footer__1">
-            <a href="index.html" class="footer__logo"><h4>NEXTGEN</h4></a>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate maiores sequi ab, rerum blanditiis dolo</p>
+            <article class="testimonial swiper-slide pt-8">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
+                    <img src="./images/lovy.jpg" alt="Testimonial">
+                </div>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Michael Chen</h5>
+                    <small class="text-gray-400">Parent</small>
+                </div>
+                <div class="testimonial__body">
+                    <p>"Best investment in my son's education! He's learning valuable skills that will benefit him for life. The instructors are patient and truly care about each child's progress."</p>
+                </div>
+            </article>
         </div>
 
-        <div class="footer__2">
-            <h4>Permalinks</h4>
-            <ul class="permalinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <div class="swiper-pagination mt-8"></div>
         </div>
+    </section>
 
-        <div class="footer__3">
-            <h4>Privacy</h4>
-            <ul class="Privacy">
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms and Conditions</a></li>
-                <li><a href="#">Refund Policy</a></li>
-            </ul>
-        </div>
-
-        <div class="footer__4">
-            <h4>Contact Us</h4>
+    <!-- Footer -->
+    <footer class="bg-bg1 pt-20 text-sm">
+        <div class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8 pb-12">
             <div>
-                <p>+254 113 909 408</p>
-                <p>oduor.lovine@gmail.com</p>
+                <a href="index.html" class="footer__logo inline-block mb-6">
+                    <h4 class="text-2xl font-bold">NEXTGEN CODERS</h4>
+                </a>
+                <p class="text-gray-300 leading-relaxed">
+                    Empowering the next generation with coding skills, creativity, and confidence to shape the future of technology.
+                </p>
             </div>
 
-            <ul class="footer__socials">
-                <li><a href="#"><i class="uil uil-facebook-f"></i></a></li>
-                <li><a href="#"><i class="uil uil-instagram-alt"></i></a></li>
-                <li><a href="#"><i class="uil uil-linkedin-alt"></i></a></li>
-                <li><a href="#"><i class="uil uil-twitter"></i></a></li>
-                <li><a href="#"><i class="uil uil-tiktok"></i></a></li>
-            </ul>
+            <div>
+                <h4 class="text-lg mb-6 font-semibold">Quick Links</h4>
+                <ul class="permalinks space-y-3">
+                    <li><a href="index.html" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="pages/about.html" class="text-gray-300 hover:text-primary transition-colors">About</a></li>
+                    <li><a href="pages/courses.html" class="text-gray-300 hover:text-primary transition-colors">Courses</a></li>
+                    <li><a href="pages/contact.html" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg mb-6 font-semibold">Legal</h4>
+                <ul class="Privacy space-y-3">
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Terms and Conditions</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Refund Policy</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg mb-6 font-semibold">Get In Touch</h4>
+                <div class="space-y-2 mb-6">
+                    <p class="text-gray-300 flex items-center gap-2">
+                        <i class="uil uil-phone"></i>
+                        <span>+254 113 909 408</span>
+                    </p>
+                    <p class="text-gray-300 flex items-center gap-2">
+                        <i class="uil uil-envelope"></i>
+                        <span>oduor.lovine@gmail.com</span>
+                    </p>
+                </div>
+
+                <ul class="footer__socials flex gap-3 text-lg">
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-facebook-f"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-instagram-alt"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-linkedin-alt"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-twitter"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-tiktok"></i></a></li>
+                </ul>
+            </div>
         </div>
 
-    </div> 
+        <div class="text-center py-6 border-t border-bg2">
+            <small class="text-gray-400">Copyright &copy; 2024 NEXTGEN CODERS. All rights reserved.</small>
+        </div>
+    </footer>
 
-    <div class="footer__copyright">
-        <small>Copyright &copy; NEXTGEN CODERS</small>
-    </div>
-</footer>
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-    <script src="./main.js"></script>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./js/main.js"></script>
 
     <script>
-
-       var swiper = new Swiper(".mySwiper", {
-  slidesPerView: 3,
-  spaceBetween: 30,
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-  loop: true,
-  autoplay: {
-    delay: 3000,
-    disableOnInteraction: false,
-  },
-  breakpoints: {
-    0: { slidesPerView: 1 },
-    768: { slidesPerView: 2 },
-    1024: { slidesPerView: 3 },
-  }
-});
-
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3,
+            spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 },
+            }
+        });
     </script>
-
 </body>
+
 </html>
