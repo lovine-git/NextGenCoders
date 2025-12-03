@@ -19,17 +19,17 @@
 
 <body>
     <!-- Navigation -->
-    <nav class="bg-transparent w-screen h-20 fixed top-0 z-50">
-        <div class="container h-full flex justify-between items-center">
-            <a href="index.html">
-                <h4 class="text-xl">NEXTGEN CODERS</h4>
+    <nav class="w-full h-20 fixed top-0 z-50 bg-bg/95 backdrop-blur-sm">
+        <div class="container h-full flex justify-between items-center px-4">
+            <a href="index.html" class="font-bold text-xl tracking-wide hover:text-primary transition-colors">
+                <h4>NEXTGEN CODERS</h4>
             </a>
 
-            <ul class="nav__menu flex items-center gap-16 md:gap-8 text-sm transition-all duration-300">
-                <li><a href="index.html" class="hover:text-bg2 transition-all duration-300">Home</a></li>
-                <li><a href="pages/about.html" class="hover:text-bg2 transition-all duration-300">About</a></li>
-                <li><a href="pages/courses.html" class="hover:text-bg2 transition-all duration-300">Courses</a></li>
-                <li><a href="pages/contact.html" class="hover:text-bg2 transition-all duration-300">Contact</a></li>
+            <ul class="nav__menu flex items-center gap-12 md:gap-8 text-sm font-medium">
+                <li><a href="index.html" class="hover:text-primary transition-all duration-300">Home</a></li>
+                <li><a href="pages/about.html" class="hover:text-primary transition-all duration-300">About</a></li>
+                <li><a href="pages/courses.html" class="hover:text-primary transition-all duration-300">Courses</a></li>
+                <li><a href="pages/contact.html" class="hover:text-primary transition-all duration-300">Contact</a></li>
             </ul>
 
             <button id="open-menu-btn" class="hidden md:inline-block bg-transparent text-3xl text-white cursor-pointer">
@@ -42,40 +42,45 @@
     </nav>
 
     <!-- Header Section -->
-    <header class="relative top-20 overflow-hidden min-h-[70vh] mb-32">
-        <div class="container grid grid-cols-1 md:grid-cols-2 items-center gap-20 h-full py-12">
-            <div>
-                <h1 class="text-4xl md:text-5xl mb-6">Empowering the Next Generation of Coders</h1>
-                <p class="my-4 mb-10 text-lg">
-                    At NextGen Coders, we make learning to code fun, easy, and exciting!
-                    Through interactive lessons and creative projects, kids learn to build games, apps, and animations —
-                    developing real-world skills while exploring their imagination.
-                </p>
-                <a href="pages/courses.html" class="btn btn-primary">Get Started</a>
-            </div>
+    <header class="pt-32 pb-20 min-h-screen flex items-center">
+        <div class="container px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-12 lg:gap-20">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                        Empowering the Next Generation of Coders
+                    </h1>
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed">
+                        At NextGen Coders, we make learning to code fun, easy, and exciting!
+                        Through interactive lessons and creative projects, kids learn to build games, apps, and animations —
+                        developing real-world skills while exploring their imagination.
+                    </p>
+                    <a href="pages/courses.html" class="btn btn-primary inline-block mt-4">Get Started</a>
+                </div>
 
-            <div>
-                <img src="./images/8.png" alt="NextGen Coders" class="w-full">
+                <div class="flex justify-center items-center">
+                    <img src="./images/8.png" alt="NextGen Coders" class="w-full max-w-lg">
+                </div>
             </div>
         </div>
     </header>
 
     <!-- Categories Section -->
-    <section class="bg-bg1 py-32">
-        <div class="container grid grid-cols-1 lg:grid-cols-[40%_60%] gap-12">
-            <div class="mr-0 lg:mr-16">
-                <h1 class="text-4xl leading-tight mb-8">Categories</h1>
-                <p class="my-4 mb-12 text-base leading-relaxed">
-                    We believe every child has the power to create something amazing with technology.
-                    Our learning categories are carefully designed to spark curiosity and build confidence
-                    as kids explore the world of coding. Our goal is simple: to nurture the next generation
-                    of thinkers, creators, and innovators who will shape the future — while making every
-                    step of the journey fun, inspiring, and unforgettable.
-                </p>
-                <a href="#" class="btn">Learn More</a>
-            </div>
+    <section class="bg-bg1 py-20">
+        <div class="container px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-12 lg:gap-16">
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-bold leading-tight">Categories</h2>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        We believe every child has the power to create something amazing with technology.
+                        Our learning categories are carefully designed to spark curiosity and build confidence
+                        as kids explore the world of coding. Our goal is simple: to nurture the next generation
+                        of thinkers, creators, and innovators who will shape the future — while making every
+                        step of the journey fun, inspiring, and unforgettable.
+                    </p>
+                    <a href="#" class="btn inline-block">Learn More</a>
+                </div>
 
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-5">
                 <article
                     class="category bg-bg2 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-[0_3rem_3rem_rgba(0,0,0,0.3)] hover:z-10">
                     <span class="category__icon bg-primary p-3 rounded-[0.9rem] inline-block">
@@ -144,13 +149,15 @@
                 </article>
             </div>
         </div>
+        </div>
     </section>
 
     <!-- Courses Section -->
-    <section class="py-24">
-        <h2 class="text-center text-4xl mb-16">Exciting Courses for Young Creators</h2>
+    <section class="py-20">
+        <div class="container px-4">
+            <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Exciting Courses for Young Creators</h2>
 
-        <div class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <article class="course-card">
                 <div class="overflow-hidden">
                     <img src="./images/game.png" alt="Game Creation Lab" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
@@ -190,13 +197,15 @@
                 </div>
             </article>
         </div>
+        </div>
     </section>
 
     <!-- FAQs Section -->
-    <section class="bg-bg1 py-24 shadow-[inset_0_0_3rem_rgba(0,0,0,0.5)]">
-        <h2 class="text-center text-4xl mb-16">Frequently Asked Questions</h2>
+    <section class="bg-bg1 py-20 shadow-[inset_0_0_3rem_rgba(0,0,0,0.5)]">
+        <div class="container px-4">
+            <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Frequently Asked Questions</h2>
 
-        <div class="container grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <article class="faq p-8 flex items-center gap-6 h-fit bg-primary cursor-pointer">
                 <div class="faq__icon self-start text-xl">
                     <i class="uil uil-plus"></i>
@@ -290,133 +299,141 @@
                 </div>
             </article>
         </div>
+        </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section class="container overflow-x-hidden relative py-24 mySwiper">
-        <h2 class="text-center text-4xl mb-16">Schools and Parents Testimonials</h2>
+    <section class="py-20 overflow-hidden">
+        <div class="container px-4 mySwiper">
+            <h2 class="text-center text-3xl md:text-4xl font-bold mb-12">Schools and Parents Testimonials</h2>
 
-        <div class="swiper-wrapper">
+        <div class="swiper-wrapper pb-12">
             <article class="testimonial swiper-slide pt-8">
-                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-[1rem] border-bg1">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
                     <img src="./images/lovy.jpg" alt="Testimonial">
                 </div>
-                <div class="text-center">
-                    <h5 class="text-lg">Bright Angels Academy</h5>
-                    <small>Principal</small>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Bright Angels Academy</h5>
+                    <small class="text-gray-400">Principal</small>
                 </div>
-                <div class="testimonial__body bg-primary p-8 mt-12 relative">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                <div class="testimonial__body">
+                    <p>"NextGen Coders has transformed how our students engage with technology. The curriculum is well-structured, and our kids are now creating their own games and apps with confidence!"</p>
                 </div>
             </article>
 
             <article class="testimonial swiper-slide pt-8">
-                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-[1rem] border-bg1">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
                     <img src="./images/lovy.jpg" alt="Testimonial">
                 </div>
-                <div class="text-center">
-                    <h5 class="text-lg">Springfield Academy</h5>
-                    <small>Principal</small>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Springfield Academy</h5>
+                    <small class="text-gray-400">Principal</small>
                 </div>
-                <div class="testimonial__body bg-primary p-8 mt-12 relative">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                <div class="testimonial__body">
+                    <p>"We've seen remarkable growth in our students' problem-solving abilities. The instructors are passionate and make learning fun. Highly recommend NextGen Coders!"</p>
                 </div>
             </article>
 
             <article class="testimonial swiper-slide pt-8">
-                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-[1rem] border-bg1">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
                     <img src="./images/lovy.jpg" alt="Testimonial">
                 </div>
-                <div class="text-center">
-                    <h5 class="text-lg">Bright Angels Academy</h5>
-                    <small>Principal</small>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Sarah Johnson</h5>
+                    <small class="text-gray-400">Parent</small>
                 </div>
-                <div class="testimonial__body bg-primary p-8 mt-12 relative">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                <div class="testimonial__body">
+                    <p>"My daughter was hesitant about coding at first, but now she can't wait for her next class! She's built her own game and is so proud. Thank you NextGen Coders!"</p>
                 </div>
             </article>
 
             <article class="testimonial swiper-slide pt-8">
-                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-[1rem] border-bg1">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
                     <img src="./images/lovy.jpg" alt="Testimonial">
                 </div>
-                <div class="text-center">
-                    <h5 class="text-lg">Bright Angels Academy</h5>
-                    <small>Principal</small>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Greenfield School</h5>
+                    <small class="text-gray-400">IT Coordinator</small>
                 </div>
-                <div class="testimonial__body bg-primary p-8 mt-12 relative">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                <div class="testimonial__body">
+                    <p>"The robotics workshop was a huge hit! Students learned teamwork, engineering, and coding all at once. It's been an invaluable addition to our curriculum."</p>
                 </div>
             </article>
 
             <article class="testimonial swiper-slide pt-8">
-                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-[1rem] border-bg1">
+                <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-4 border-bg2 shadow-lg">
                     <img src="./images/lovy.jpg" alt="Testimonial">
                 </div>
-                <div class="text-center">
-                    <h5 class="text-lg">Bright Angels Academy</h5>
-                    <small>Principal</small>
+                <div class="text-center mb-2">
+                    <h5 class="text-lg font-semibold">Michael Chen</h5>
+                    <small class="text-gray-400">Parent</small>
                 </div>
-                <div class="testimonial__body bg-primary p-8 mt-12 relative">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                <div class="testimonial__body">
+                    <p>"Best investment in my son's education! He's learning valuable skills that will benefit him for life. The instructors are patient and truly care about each child's progress."</p>
                 </div>
             </article>
         </div>
 
-        <div class="swiper-pagination"></div>
+            <div class="swiper-pagination mt-8"></div>
+        </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-bg1 pt-20 text-sm">
-        <div class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-20 md:gap-8">
+        <div class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8 pb-12">
             <div>
-                <a href="index.html" class="footer__logo">
-                    <h4 class="text-lg mb-5">NEXTGEN</h4>
+                <a href="index.html" class="footer__logo inline-block mb-6">
+                    <h4 class="text-2xl font-bold">NEXTGEN CODERS</h4>
                 </a>
-                <p class="mb-8">
-                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate maiores sequi ab, rerum
-                    blanditiis dolo
+                <p class="text-gray-300 leading-relaxed">
+                    Empowering the next generation with coding skills, creativity, and confidence to shape the future of technology.
                 </p>
             </div>
 
             <div>
-                <h4 class="text-lg mb-5">Permalinks</h4>
-                <ul class="permalinks">
-                    <li class="mb-3"><a href="index.html" class="hover:underline">Home</a></li>
-                    <li class="mb-3"><a href="pages/about.html" class="hover:underline">About</a></li>
-                    <li class="mb-3"><a href="pages/courses.html" class="hover:underline">Courses</a></li>
-                    <li class="mb-3"><a href="pages/contact.html" class="hover:underline">Contact</a></li>
+                <h4 class="text-lg mb-6 font-semibold">Quick Links</h4>
+                <ul class="permalinks space-y-3">
+                    <li><a href="index.html" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="pages/about.html" class="text-gray-300 hover:text-primary transition-colors">About</a></li>
+                    <li><a href="pages/courses.html" class="text-gray-300 hover:text-primary transition-colors">Courses</a></li>
+                    <li><a href="pages/contact.html" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
                 </ul>
             </div>
 
             <div>
-                <h4 class="text-lg mb-5">Privacy</h4>
-                <ul class="Privacy">
-                    <li class="mb-3"><a href="#" class="hover:underline">Privacy Policy</a></li>
-                    <li class="mb-3"><a href="#" class="hover:underline">Terms and Conditions</a></li>
-                    <li class="mb-3"><a href="#" class="hover:underline">Refund Policy</a></li>
+                <h4 class="text-lg mb-6 font-semibold">Legal</h4>
+                <ul class="Privacy space-y-3">
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Terms and Conditions</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Refund Policy</a></li>
                 </ul>
             </div>
 
             <div>
-                <h4 class="text-lg mb-5">Contact Us</h4>
-                <div>
-                    <p>+254 113 909 408</p>
-                    <p>oduor.lovine@gmail.com</p>
+                <h4 class="text-lg mb-6 font-semibold">Get In Touch</h4>
+                <div class="space-y-2 mb-6">
+                    <p class="text-gray-300 flex items-center gap-2">
+                        <i class="uil uil-phone"></i>
+                        <span>+254 113 909 408</span>
+                    </p>
+                    <p class="text-gray-300 flex items-center gap-2">
+                        <i class="uil uil-envelope"></i>
+                        <span>oduor.lovine@gmail.com</span>
+                    </p>
                 </div>
 
-                <ul class="footer__socials flex gap-4 text-xl mt-8">
-                    <li><a href="#"><i class="uil uil-facebook-f"></i></a></li>
-                    <li><a href="#"><i class="uil uil-instagram-alt"></i></a></li>
-                    <li><a href="#"><i class="uil uil-linkedin-alt"></i></a></li>
-                    <li><a href="#"><i class="uil uil-twitter"></i></a></li>
-                    <li><a href="#"><i class="uil uil-tiktok"></i></a></li>
+                <ul class="footer__socials flex gap-3 text-lg">
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-facebook-f"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-instagram-alt"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-linkedin-alt"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-twitter"></i></a></li>
+                    <li><a href="#" class="hover:scale-110 transition-transform"><i class="uil uil-tiktok"></i></a></li>
                 </ul>
             </div>
         </div>
 
-        <div class="text-center mt-16 py-5 border-t border-bg2">
-            <small>Copyright &copy; NEXTGEN CODERS</small>
+        <div class="text-center py-6 border-t border-bg2">
+            <small class="text-gray-400">Copyright &copy; 2024 NEXTGEN CODERS. All rights reserved.</small>
         </div>
     </footer>
 
