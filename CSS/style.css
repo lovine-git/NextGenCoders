@@ -240,16 +240,26 @@ header {
 .faq {
     border-radius: 1rem;
     transition: var(--transition);
+    margin-bottom: 1rem;
+    background: var(--color-primary);
 }
 
 .faq:hover {
     transform: translateY(-0.2rem);
     box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+    background: var(--color-bg2);
+}
+
+.faq h4 {
+    font-weight: 500;
+    font-size: 1rem;
 }
 
 .faq p {
-    margin-top: 0.8rem;
+    margin-top: 1rem;
     display: none;
+    color: var(--color-light);
+    line-height: 1.8;
 }
 
 .faq.open p {
@@ -258,10 +268,25 @@ header {
 
 .faq__icon {
     transition: var(--transition);
+    font-size: 1.5rem;
+    flex-shrink: 0;
 }
 
 .faq.open .faq__icon {
     transform: rotate(45deg);
+}
+
+/* FAQ Section specific spacing */
+section.faq-section {
+    padding: 5rem 0;
+}
+
+section.faq-section h2 {
+    margin-bottom: 3rem;
+}
+
+section.faq-section .container > div {
+    gap: 1rem;
 }
 
 /* Testimonials Section Styling */
